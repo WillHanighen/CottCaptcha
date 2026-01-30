@@ -1,0 +1,442 @@
+/* CottCaptcha Styles */
+.cott-captcha {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.cott-captcha * {
+  box-sizing: border-box;
+}
+
+.cott-captcha-inner {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Theme: Dark */
+.cott-captcha.theme-dark .cott-captcha-inner {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid #2a2a4e;
+}
+
+.cott-captcha.theme-dark {
+  color: #e0e0e0;
+}
+
+/* Theme: Light */
+.cott-captcha.theme-light .cott-captcha-inner {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%);
+  border: 1px solid #ddd;
+}
+
+.cott-captcha.theme-light {
+  color: #333;
+}
+
+/* Header */
+.cott-captcha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cott-captcha-logo {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.cott-captcha-attempt {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Content */
+.cott-captcha-content {
+  padding: 20px;
+  min-height: 300px;
+}
+
+/* Footer */
+.cott-captcha-footer {
+  padding: 10px;
+  text-align: center;
+  opacity: 0.5;
+  font-size: 11px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Mode Common Styles */
+.captcha-mode h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+.captcha-subtitle {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  text-align: center;
+  opacity: 0.9;
+}
+
+.captcha-hint {
+  margin: 0 0 16px 0;
+  font-size: 12px;
+  text-align: center;
+  opacity: 0.6;
+  font-style: italic;
+}
+
+/* Tic-Tac-Toe */
+.ttt-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 240px;
+  margin: 0 auto 16px;
+}
+
+.ttt-cell {
+  aspect-ratio: 1;
+  font-size: 32px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ttt-cell:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+.ttt-x { color: #ff6b6b; }
+.ttt-o { color: #4ecdc4; }
+
+.ttt-status {
+  text-align: center;
+  font-size: 14px;
+  min-height: 40px;
+}
+
+/* Pattern Memory */
+.pattern-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 200px;
+  margin: 0 auto 16px;
+}
+
+.pattern-btn {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+  opacity: 0.6;
+}
+
+.pattern-btn:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+.pattern-active {
+  opacity: 1 !important;
+  transform: scale(1.15) !important;
+  box-shadow: 0 0 20px currentColor;
+}
+
+.pattern-clicked {
+  transform: scale(0.9);
+}
+
+.pattern-error {
+  animation: shake 0.5s ease-in-out;
+}
+
+.pattern-progress {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 12px;
+  letter-spacing: 3px;
+}
+
+.pattern-start {
+  display: block;
+  margin: 0 auto 12px;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.pattern-start:hover {
+  transform: scale(1.05);
+}
+
+.pattern-status {
+  text-align: center;
+  font-size: 13px;
+  min-height: 36px;
+}
+
+/* Find Button */
+.find-arena {
+  position: relative;
+  height: 200px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.find-target {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  transition: transform 0.1s ease-out, width 0.3s, height 0.3s;
+}
+
+.find-target:hover {
+  transform: scale(1.1);
+}
+
+.find-progress, .find-status {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Math Torture */
+.math-problem {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.math-timer {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.math-input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  text-align: center;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: inherit;
+  margin-bottom: 12px;
+}
+
+.math-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.math-submit {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.math-progress, .math-status {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Typing Chaos */
+.typing-display-container {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.typing-display {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.05s;
+}
+
+.typing-timer {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.typing-input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: inherit;
+  margin-bottom: 12px;
+}
+
+.typing-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.typing-input.typing-error {
+  border-color: #ff4444;
+  background: rgba(255, 0, 0, 0.1);
+}
+
+.typing-submit {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.typing-status {
+  text-align: center;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+/* Slider Puzzle */
+.slider-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.slider-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  max-width: 180px;
+  margin: 0 auto 16px;
+}
+
+.slider-tile {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  transition: all 0.15s;
+}
+
+.slider-tile:hover:not(.slider-empty) {
+  transform: scale(1.05);
+}
+
+.slider-empty {
+  background: rgba(255, 255, 255, 0.05);
+  cursor: default;
+}
+
+.slider-invalid {
+  animation: shake 0.3s ease-in-out;
+}
+
+.slider-status {
+  text-align: center;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+/* Timer danger */
+.timer-danger {
+  color: #ff4444 !important;
+  font-weight: bold;
+  animation: pulse 0.5s ease-in-out infinite;
+}
+
+/* Result */
+.cott-captcha-result {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.result-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.result-text {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.result-subtext {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.cott-captcha-result.success .result-text {
+  color: #4ecdc4;
+}
+
+.cott-captcha-result.failure .result-text {
+  color: #ff6b6b;
+}
+
+/* Animations */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
